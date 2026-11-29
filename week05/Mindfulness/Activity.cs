@@ -21,7 +21,7 @@ public class Activity
         Console.WriteLine();
 
         Console.Write("How long, in seconds, would you like for your session? ");
-        
+
         _duration = int.Parse(Console.ReadLine());
 
         Console.WriteLine();
@@ -32,7 +32,7 @@ public class Activity
     protected void EndActivity()
     {
         Console.WriteLine();
-        Console.WriteLine("Good job!");
+        Console.WriteLine("Great job!");
         ShowSpinner(2);
 
         Console.WriteLine();
